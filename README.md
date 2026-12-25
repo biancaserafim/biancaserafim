@@ -1,4 +1,4 @@
-## Olá, eu sou Bianca Serafim!
+## <img src="assets/bianca-title.svg" width="353" alt="Olá, eu sou Bianca Serafim!">
 
 <img align="right" src="assets/header-curious.gif" width="350" alt="Bianca programando em um escritório retrô animado, com vista para os Alpes suíços.">
 
@@ -10,7 +10,7 @@ Interesse em desenvolvimento de software, back-end e bancos de dados.
 <p align="left">
   <a href="https://www.linkedin.com/in/biancaserafim"><img src="assets/linkedin-badge.svg" width="112" alt="LinkedIn"></a>
   <a href="https://biancaserafim.github.io/meu-cv/"><img src="assets/portfolio-badge.svg" width="112" alt="Portfólio"></a>
-  <a href="mailto:biancaserafim368@gmail.com"><img src="assets/email-badge.svg" width="112" alt="E-mail"></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=biancaserafim368%40gmail.com"><img src="assets/email-badge.svg" width="112" alt="E-mail"></a>
 </p>
 
 <br clear="both">
