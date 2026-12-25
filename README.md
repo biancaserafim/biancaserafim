@@ -11,9 +11,9 @@
 </p>
 </details>
 
-<details>
+<details name="room-light">
 <summary>🐾 Fazer carinho no cachorro</summary>
-<p align="center"><img src="assets/dog-heart.gif" width="98" alt="Cachorro em pixel art soltando corações"></p>
+<p align="center"><img src="assets/header-pet.gif" width="100%" alt="Escritório retrô com o cachorro soltando corações em pixel art"></p>
 </details>
 
 <p align="center">
