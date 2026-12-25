@@ -1,12 +1,26 @@
+<details name="room-light" open>
+<summary>☀️ Luz acesa</summary>
 <p align="center">
-  <a href="https://biancaserafim.github.io/biancaserafim/"><img src="assets/header.gif" width="100%" alt="Bianca no escritório retrô animado, com vista para os Alpes suíços"></a>
+  <img src="assets/header.gif" width="100%" alt="Bianca no escritório retrô animado, com a luminária acesa e vista dos Alpes suíços">
 </p>
+</details>
+<details name="room-light">
+<summary>🌙 Apagar a luz</summary>
+<p align="center">
+  <img src="assets/header-night.gif" width="100%" alt="Escritório retrô com a luminária apagada, janela iluminada e monitor brilhando">
+</p>
+</details>
+
+<details>
+<summary>🐾 Fazer carinho no cachorro</summary>
+<p align="center"><img src="assets/dog-heart.gif" width="98" alt="Cachorro em pixel art soltando corações"></p>
+</details>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/bianca-serafim"><img src="assets/linkedin.svg" alt="LinkedIn"></a>
   <a href="https://biancaserafim.github.io/meu-cv/"><img src="assets/portfolio.svg" alt="Portfólio"></a>
   <a href="mailto:biancaserafim368@gmail.com"><img src="assets/email.svg" alt="E-mail"></a>
 </p>
-<p align="center"><a href="https://biancaserafim.github.io/biancaserafim/">Explore meu espaço interativo</a></p>
 
 ## Sobre mim
 
