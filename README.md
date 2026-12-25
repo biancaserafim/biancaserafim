@@ -8,9 +8,9 @@ IFSULDEMINAS — Campus Machado · 4º período concluído
 Interesse em desenvolvimento de software, back-end e bancos de dados.
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/biancaserafim"><img src="assets/linkedin.svg" width="112" alt="LinkedIn"></a>
-  <a href="https://biancaserafim.github.io/meu-cv/"><img src="assets/portfolio.svg" width="112" alt="Portfólio"></a>
-  <a href="mailto:biancaserafim368@gmail.com"><img src="assets/email.svg" width="112" alt="E-mail"></a>
+  <a href="https://www.linkedin.com/in/biancaserafim"><img src="assets/linkedin-badge.svg" width="112" alt="LinkedIn"></a>
+  <a href="https://biancaserafim.github.io/meu-cv/"><img src="assets/portfolio-badge.svg" width="112" alt="Portfólio"></a>
+  <a href="mailto:biancaserafim368@gmail.com"><img src="assets/email-badge.svg" width="112" alt="E-mail"></a>
 </p>
 
 <br clear="both">
