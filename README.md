@@ -1,7 +1,7 @@
-<p align="center"><img src="assets/header-curious.gif" width="580" alt="Bianca no escritório retrô animado. O monitor exibe código Java; o trem percorre os trilhos e as nuvens se movimentam, a luminária alterna entre ligada e desligada e o cachorro solta corações."></p>
+<p align="center"><img src="assets/header-curious.gif" width="520" alt="Bianca no escritório retrô animado. O monitor exibe código Java; o trem percorre os trilhos e as nuvens se movimentam, a luminária alterna entre ligada e desligada e o cachorro solta corações."></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bianca-serafim"><img src="assets/linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/biancaserafim"><img src="assets/linkedin.svg" alt="LinkedIn"></a>
   <a href="https://biancaserafim.github.io/meu-cv/"><img src="assets/portfolio.svg" alt="Portfólio"></a>
   <a href="mailto:biancaserafim368@gmail.com"><img src="assets/email.svg" alt="E-mail"></a>
 </p>
