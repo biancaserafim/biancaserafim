@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/header-curious.gif" width="100%" alt="Bianca no escritório retrô animado. O monitor exibe código Java; o trem percorre os trilhos e as nuvens se movimentam, a luminária alterna entre ligada e desligada e o cachorro solta corações."></p>
+<p align="center"><img src="assets/header-curious.gif" width="640" alt="Bianca no escritório retrô animado. O monitor exibe código Java; o trem percorre os trilhos e as nuvens se movimentam, a luminária alterna entre ligada e desligada e o cachorro solta corações."></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/bianca-serafim"><img src="assets/linkedin.svg" alt="LinkedIn"></a>
