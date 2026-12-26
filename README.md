@@ -1,4 +1,4 @@
-## Olá, eu sou Bianca Serafim!
+## <img src="assets/bianca-title.svg" width="353" alt="Olá, eu sou Bianca Serafim!">
 
 **Estudante de Sistemas de Informação**  
 IFSULDEMINAS — Campus Machado · 4º período concluído
