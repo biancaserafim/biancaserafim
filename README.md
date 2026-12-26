@@ -8,7 +8,7 @@ Interesse em desenvolvimento de software, back-end e bancos de dados.
 <p align="center"><img src="assets/header-curious.gif" width="650" alt="Bianca programando em um escritório retrô animado, com vista dos Alpes suíços."></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/biancaserafim"><img src="assets/linkedin-badge.svg" width="112" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/bianca-serafim/"><img src="assets/linkedin-badge.svg" width="112" alt="LinkedIn"></a>
   <a href="https://biancaserafim.github.io/meu-cv/"><img src="assets/portfolio-badge.svg" width="112" alt="Portfólio"></a>
   <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=biancaserafim368%40gmail.com"><img src="assets/email-badge.svg" width="112" alt="E-mail"></a>
 </p>
