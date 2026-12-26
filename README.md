@@ -1,9 +1,4 @@
-## <img src="assets/bianca-title.svg" width="353" alt="Olá, eu sou Bianca Serafim!">
-
-<img align="right" src="assets/header-blended.gif" width="350" alt="Bianca programando em um escritório retrô animado, com vista para os Alpes suíços.">
-
-**Estudante de Sistemas de Informação**  
-IFSULDEMINAS — Campus Machado · 4º período concluído
+<p align="left"><img src="assets/header-intro.gif" width="650" alt="Olá, eu sou Bianca Serafim! Estudante de Sistemas de Informação — IFSULDEMINAS, Campus Machado, 4º período concluído. Escritório retrô animado com vista dos Alpes suíços."></p>
 
 Interesse em desenvolvimento de software, back-end e bancos de dados.
 
@@ -12,8 +7,6 @@ Interesse em desenvolvimento de software, back-end e bancos de dados.
   <a href="https://biancaserafim.github.io/meu-cv/"><img src="assets/portfolio-badge.svg" width="112" alt="Portfólio"></a>
   <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=biancaserafim368%40gmail.com"><img src="assets/email-badge.svg" width="112" alt="E-mail"></a>
 </p>
-
-<br clear="both">
 
 ## <img src="assets/section-sobre.svg" width="117" alt="Sobre mim">
 
