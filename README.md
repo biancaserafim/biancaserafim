@@ -1,6 +1,11 @@
-<p align="left"><img src="assets/header-intro.gif" width="650" alt="Olá, eu sou Bianca Serafim! Estudante de Sistemas de Informação — IFSULDEMINAS, Campus Machado, 4º período concluído. Escritório retrô animado com vista dos Alpes suíços."></p>
+## Olá, eu sou Bianca Serafim!
+
+**Estudante de Sistemas de Informação**  
+IFSULDEMINAS — Campus Machado · 4º período concluído
 
 Interesse em desenvolvimento de software, back-end e bancos de dados.
+
+<p align="left"><img src="assets/header-curious.gif" width="400" alt="Bianca programando em um escritório retrô animado, com vista dos Alpes suíços."></p>
 
 <p align="left">
   <a href="https://www.linkedin.com/in/biancaserafim"><img src="assets/linkedin-badge.svg" width="112" alt="LinkedIn"></a>
