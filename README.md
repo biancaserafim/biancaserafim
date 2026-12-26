@@ -1,4 +1,4 @@
-## <img src="assets/bianca-title.svg" width="353" alt="Olá, eu sou Bianca Serafim!">
+## <img src="assets/bianca-arcade-title.svg" width="320" alt="Olá, eu sou Bianca Serafim!">
 
 <img src="assets/academic-intro.svg" width="411" alt="Estudante de Sistemas de Informação. IFSULDEMINAS — Campus Machado · 4º período concluído">
 
