@@ -1,6 +1,6 @@
 ## <img src="assets/bianca-title.svg" width="353" alt="Olá, eu sou Bianca Serafim!">
 
-<img align="right" src="assets/header-curious.gif" width="350" alt="Bianca programando em um escritório retrô animado, com vista para os Alpes suíços.">
+<img align="right" src="assets/header-blended.gif" width="350" alt="Bianca programando em um escritório retrô animado, com vista para os Alpes suíços.">
 
 **Estudante de Sistemas de Informação**  
 IFSULDEMINAS — Campus Machado · 4º período concluído
