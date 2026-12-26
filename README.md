@@ -1,6 +1,6 @@
 ## <img src="assets/bianca-title.svg" width="353" alt="Olá, eu sou Bianca Serafim!">
 
-**Estudante de Sistemas de Informação**  
+Estudante de Sistemas de Informação  
 IFSULDEMINAS — Campus Machado · 4º período concluído
 
 Interesse em desenvolvimento de software, back-end e bancos de dados.
